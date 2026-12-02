@@ -1,0 +1,52 @@
+
+## Interface: 120105
+## Author: NewCraft
+## IconTexture: Interface\AddOns\NewCraftOrderPlus\Media\NCAddonIcon
+## SavedVariables: NewCraftOrderPlusDB
+## Title: NewCraft+
+## Version: 1.0.3
+## X-NewCraft-Edition: Public
+## Notes: Craft smarter. Pay less.
+
+CatalogData.lua
+PvPData.lua
+Catalog.lua
+Core.lua
+Shopping.lua
+AuctionHouse.lua
+ShoppingHotfix.lua
+SilentCommunication.lua
+Availability.lua
+ButtonStyle.lua
+CustomerMinimap.lua
+Notifications.lua
+AdvancedProtection.lua
+CatalogUI.lua
+ShoppingImprovements.lua
+SmartSpark.lua
+UIPolish.lua
+OrderHistory.lua
+HistoryImprovements.lua
+QuickSetup120.lua
+CustomerDashboard.lua
+LayoutDefaults.lua
+VisualIdentity.lua
+UniversalRecipeData.lua
+UniversalRecipes.lua
+UniversalRefresh.lua
+CraftingAppearance.lua
+NotificationPolish112.lua
+CraftingPanelPolish161.lua
+ShoppingIntelligence.lua
+RecipeQueue.lua
+CombinedShopping.lua
+OrderRecovery.lua
+DefaultPricing.lua
+OrderJourney.lua
+OrderProgress.lua
+PatchNotesData.lua
+PatchNotes.lua
+CompletionDelivery.lua
+SmartMailDetection.lua
+QualityOfLife102.lua
+PublicPolicy.lua
